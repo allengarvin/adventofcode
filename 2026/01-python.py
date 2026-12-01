@@ -13,7 +13,7 @@ def main(args):
 
 if __name__ == "__main__":
     day = sys.argv[0].split("-")[0]
-    ap = argparse.ArgumentParser(description="2026 Day {0} AOC: FOO FOO".format(day))
+    ap = argparse.ArgumentParser(description="2026 Day {0} AOC: Dusty shed".format(day))
     ap.add_argument("file", help="Input file", default=day + "-input.txt", nargs="?")
     main(ap.parse_args())
     
