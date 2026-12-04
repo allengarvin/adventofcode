@@ -2,9 +2,6 @@
 
 import sys, argparse, operator, re
 
-def color(ch):
-    return {"r":"red", "o":"orange", "b":"blue", "v":"violet", "g":"green", "y":"yellow"}[ch]
-
 def run_program(program):
     tape = "roygbv" * len(program)
     pc = 0
@@ -14,7 +11,6 @@ def run_program(program):
         pc += step
 
     return pc
-
 
 def main(args):
     program = open(args.file).read().strip()
